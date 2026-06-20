@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block title %}Edit Task{% endblock %}
+
+{% block content %}
+
+<h2>Edit Task</h2>
+
+<form method="post">
+    <input 
+        type="text"
+        name="content"
+        value="{{ task.content }}"
+        required
+    >
+
+    <br><br>
+
+    <input type="submit" value="Update Task">
+</form>
+
+<br>
+
+<a href="/">Back to Home</a>
+
+{% endblock %}
